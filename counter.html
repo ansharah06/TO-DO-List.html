@@ -18,19 +18,19 @@
         </head>
 <h1>Tasbeeh counter</h1>
         <h1 id="count">0</h1>
-        <button onclick="add()">+</button>
-                <button onclick="minus()">-</button>
+        <button onclick="increase()">+</button>
+                <button onclick="decrease()">-</button>
         <button onclick="reset()">reset</button>
         <script>
             let count=0;
-            function add(){
-                count =count +1;
+            function increase(){
+                count ++;
                 document.getElementById("count").innerText =count;
 
             }
 
-            function minus(){
-                count= count -1;
+            function decrease(){
+                 count --;
                 document.getElementById("count").innerText =count;
 
             }
