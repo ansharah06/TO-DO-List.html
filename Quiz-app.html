@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+    <head>
+
+    </head>
+    <title>Quiz app</title>
+    <style>
+        body{
+            text-align: center;
+            margin-top: 50px;
+        }
+        button{
+            display: center;
+            padding: 10px;
+            margin:5px 10px
+        }
+        h1{
+            text-align: center;
+            text-decoration-color:black ;
+        }
+    </style>
+    <body>
+        <h1>Question?</h1>
+        <h2> What does <span>HTML</span> stand for?</h2>
+        <button onclick="checkAnswer('A')">Hper Text Markup Language </button>
+        <button onclick="checkAnswer('B')">Home Tool Markup Language</button>
+        <h3 id="result"></h3>
+        <script>
+            function checkAnswer(answer){
+                if (answer ==="A"){
+                    document.getElementById("result").innerHTML="correct";
+                }
+                else{
+                    document.getElementById("result").innerHTML="wrong";
+                }
+            }
+            </script>
+    </body>
+</html>
